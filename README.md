@@ -15,6 +15,10 @@ A lightweight, dark-mode desktop app for downloading full YouTube videos or spec
 - **Python 3.10+** (includes `tkinter`)
 - `yt-dlp` and `ffmpeg` *(if not installed, open the **Update** tab in the app and click **Check for Updates** → **Download & Install Updates**)*
 
+## Download
+
+[![Download YT Clipper](https://img.shields.io/badge/Download-yt__clipper__app.pyw-4f8ff7?style=for-the-badge&logo=python&logoColor=white)](https://github.com/kyky2005/YT-Clipper/raw/main/yt_clipper_app.pyw)
+
 ## Quick Start
 1. Download `yt_clipper_app.pyw` from this repository.
 2. **Windows:** Double-click `yt_clipper_app.pyw` to launch (no terminal window). On first run, it automatically adds **YT Clipper** to your Start Menu so you can open it from Windows Search.
