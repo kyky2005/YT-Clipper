@@ -17,7 +17,9 @@ A lightweight, dark-mode desktop app for downloading full YouTube videos or spec
 
 ## Download
 
-[![Download YT Clipper](https://img.shields.io/badge/Download-yt__clipper__app.pyw-4f8ff7?style=for-the-badge&logo=python&logoColor=white)](https://github.com/kyky2005/YT-Clipper/raw/main/yt_clipper_app.pyw)
+[![Download YT Clipper (ZIP)](https://img.shields.io/badge/Download-YT%20Clipper%20(.zip)-4f8ff7?style=for-the-badge&logo=python&logoColor=white)](https://github.com/kyky2005/YT-Clipper/archive/refs/heads/main.zip)
+
+*(Or right-click [yt_clipper_app.pyw](https://github.com/kyky2005/YT-Clipper/raw/main/yt_clipper_app.pyw) → **Save Link As...** to save just the app file.)*
 
 ## Quick Start
 1. Download `yt_clipper_app.pyw` from this repository.
